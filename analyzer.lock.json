@@ -2,16 +2,16 @@
   "assets": {
     "aarch64-macos": {
       "name": "gtfs-analyzer-aarch64-macos.tar.gz",
-      "sha256": "9a0510c4e1bd01371e1d02c40dd147623fea6e6a304d4f5dc103a4963ee2044d"
+      "sha256": "4bf7fa97cc253e9ff02911733e0bcf955dab97a6e008695d74fe3fbb20c8a423"
     },
     "x86_64-linux": {
       "name": "gtfs-analyzer-x86_64-linux.tar.gz",
-      "sha256": "c3326278706a8f7e14ae25ba90619bd7cf3c8c0d33e3abacff343d218c5f1fc4"
+      "sha256": "d732fc8f27a5ad54683cec7069b6c42a7cc1ff1a77568c6de1e4cda2e1d8342f"
     }
   },
   "production_platform": "x86_64-linux",
-  "release_tag": "v0.19.0",
+  "release_tag": "v0.25.0",
   "repository": "ttezer/gtfs-analyzer",
   "schema": "gtfs-jp-monitor-analyzer-lock/1",
-  "version": "0.19.0"
+  "version": "0.25.0"
 }
